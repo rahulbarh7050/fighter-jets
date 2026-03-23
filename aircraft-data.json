@@ -1,0 +1,431 @@
+[
+  {
+    "id": 1,
+    "name": "HAL Tejas (LCA Tejas)",
+    "role": "Light Combat Aircraft",
+    "category": "active",
+    "origin": "India",
+    "manufacturer": "HAL Bangalore",
+    "img": "images/HAL_tEJAS.jpg",
+    "description": "HAL Tejas is India's indigenous 4th-generation light combat aircraft developed by Hindustan Aeronautics Limited under the Light Combat Aircraft programme. It is the smallest and lightest supersonic combat aircraft in its class, featuring a tailless compound delta wing configuration with fly-by-wire flight controls. Tejas achieved Initial Operational Clearance (IOC) in 2016 and Full Operational Clearance (FOC) in 2019. The IAF has ordered over 180 aircraft across Mk1 and Mk1A variants. The Mk1A features an Active Electronically Scanned Array (AESA) radar, advanced electronic warfare suite, and beyond-visual-range (BVR) missiles. A symbol of India's Atmanirbhar Bharat initiative in defence.",
+    "specs": [
+      { "key": "Max Speed",        "value": "Mach 1.8" },
+      { "key": "Combat Range",     "value": "500 km" },
+      { "key": "Service Ceiling",  "value": "15,240 m" },
+      { "key": "Empty Weight",     "value": "6,560 kg" },
+      { "key": "In Service",       "value": "2016" },
+      { "key": "Engine",           "value": "GE F404-GE-IN20" },
+      { "key": "Thrust",           "value": "85 kN (afterburning)" },
+      { "key": "Country",          "value": "🇮🇳 India" }
+    ],
+    "gallery": [
+      "images/HAL_Tejas_1.avif","images/HAL_Tejas_2.jpeg"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sukhoi Su-30MKI",
+    "role": "Air Superiority / Multirole Fighter",
+    "category": "active",
+    "origin": "Russia / India",
+    "manufacturer": "HAL (license) / Sukhoi",
+    "img": "images/Su-30.jpeg",
+    "description": "The Su-30MKI is the primary frontline fighter of the Indian Air Force and constitutes the backbone of its air power. This twin-engine supermaneuverable multirole air superiority fighter was developed jointly by Russia's Sukhoi and India's HAL. Its defining feature is three-dimensional thrust-vectoring nozzles that give it extraordinary agility. India operates over 260 Su-30MKIs, many license-built by HAL in Nasik. The aircraft has been progressively upgraded with Israeli avionics, Indian systems like the Nirbhay cruise missile, and is being fitted with BrahMos-A supersonic cruise missiles, making it one of the most formidable Su-30 variants in the world.",
+    "specs": [
+      { "key": "Max Speed",       "value": "Mach 2.0" },
+      { "key": "Combat Range",    "value": "3,000 km" },
+      { "key": "Service Ceiling", "value": "17,300 m" },
+      { "key": "MTOW",            "value": "38,800 kg" },
+      { "key": "In Service",      "value": "2002" },
+      { "key": "Engine",          "value": "2× Saturn AL-31FP" },
+      { "key": "Thrust",          "value": "2×123 kN" },
+      { "key": "Crew",            "value": "2 (Pilot + WSO)" }
+    ],
+    "gallery": [
+      "images/Su-30_1.jpeg","images/Su-30_2.jpeg"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dassault Rafale",
+    "role": "4.5-Gen Multirole Fighter",
+    "category": "active",
+    "origin": "France",
+    "manufacturer": "Dassault Aviation",
+    "img": "images/rafale.jpg",
+    "description": "The Dassault Rafale is a French twin-engine, canard delta wing, multirole fighter aircraft often classified as 4.5-generation. India signed a landmark ₹59,000 crore deal for 36 Rafale jets in 2016. All 36 aircraft were delivered to the IAF by December 2021, with No. 17 Squadron 'Golden Arrows' and No. 101 Squadron 'Falcons' as operators. The Rafale comes equipped with the RBE2-AA AESA radar, SPECTRA EW suite, Meteor BVR missiles (the longest-range BVR missile in IAF inventory), and SCALP long-range cruise missiles. Its Omnirole capability allows simultaneous air-to-air and air-to-ground missions. India has also ordered 26 Rafale Marine jets for the Indian Navy.",
+    "specs": [
+      { "key": "Max Speed",      "value": "Mach 1.8" },
+      { "key": "Ferry Range",    "value": "3,700 km" },
+      { "key": "Service Ceiling","value": "15,240 m" },
+      { "key": "MTOW",           "value": "24,500 kg" },
+      { "key": "IAF Delivery",   "value": "2020–2021" },
+      { "key": "Engine",         "value": "2× Safran M88-4E" },
+      { "key": "Thrust",         "value": "2×75 kN (dry)" },
+      { "key": "IAF Units",      "value": "36" }
+    ],
+    "gallery": [
+      "images/rafale_1.jpg","images/rafale_2.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "MiG-29 (UPG / K / KUB)",
+    "role": "Air Superiority + Naval Fighter",
+    "category": "active",
+    "origin": "Russia",
+    "manufacturer": "Mikoyan (RSK MiG)",
+    "img": "images/mig-29.jpg",
+    "description": "India operates three variants of the iconic MiG-29: the upgraded UPG variant for the Indian Air Force, and the K and KUB carrier-based variants for the Indian Navy operating from INS Vikramaditya. The IAF's 69 MiG-29s have been upgraded with the Zhuk-ME radar, new avionics, air-to-air refuelling capability, and BVR missiles. The MiG-29's powerful twin Klimov RD-33 engines and excellent thrust-to-weight ratio make it a formidable dogfighter. The naval K/KUB variants feature folding wings, strengthened undercarriage, and an arrestor hook for carrier operations.",
+    "specs": [
+      { "key": "Max Speed",       "value": "Mach 2.25" },
+      { "key": "Combat Range",    "value": "2,100 km" },
+      { "key": "Service Ceiling", "value": "18,013 m" },
+      { "key": "MTOW",            "value": "18,000 kg" },
+      { "key": "IAF Service",     "value": "1987" },
+      { "key": "Engine",          "value": "2× Klimov RD-33MK" },
+      { "key": "Thrust",          "value": "2×87 kN" },
+      { "key": "Variants",        "value": "UPG / K / KUB" }
+    ],
+    "gallery": [
+      "images/mig-29_1.jpg","images/mig-29_2.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "SEPECAT Jaguar",
+    "role": "Deep Strike / Ground Attack",
+    "category": "active",
+    "origin": "France / UK",
+    "manufacturer": "SEPECAT Consortium",
+    "img": "images/jaguar.jpg",
+    "description": "The SEPECAT Jaguar is a twin-engine transonic ground attack and deep strike aircraft developed jointly by France and the UK. India inducted it as the IS (single-seat) and IT (trainer) variants. Named 'Shamsher' (Sword of Justice) by the IAF, the Jaguar has undergone multiple upgrades under the DARIN (Display Attack and Ranging Inertial Navigation) program. Indian Jaguars are equipped with DARIN-III avionics, Agave radar for anti-shipping missions, and can carry a wide variety of precision weapons including the BrahMos cruise missile on modified airframes. Currently being phased out as Tejas and Rafale expand.",
+    "specs": [
+      { "key": "Max Speed",    "value": "Mach 1.6" },
+      { "key": "Ferry Range",  "value": "3,524 km" },
+      { "key": "Service Ceiling","value": "14,000 m" },
+      { "key": "MTOW",         "value": "15,700 kg" },
+      { "key": "IAF Service",  "value": "1979" },
+      { "key": "Engine",       "value": "2× Adour Mk811" },
+      { "key": "Thrust",       "value": "2×37.4 kN" },
+      { "key": "IAF Name",     "value": "Shamsher" }
+    ],
+    "gallery": [
+      "images/jaguar_1.jpg","images/jaguar_2.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Mirage 2000 (H/TH)",
+    "role": "Multirole Delta-Wing Fighter",
+    "category": "active",
+    "origin": "France",
+    "manufacturer": "Dassault Aviation",
+    "img": "images/mirage.jpg",
+    "description": "The Dassault Mirage 2000 — called 'Vajra' (Thunderbolt) by the IAF — is a single-engine delta wing multirole fighter. India's Mirage 2000H/TH aircraft rose to global fame during the 1999 Kargil War, where they delivered laser-guided bombs (Paveway) with deadly precision against Pakistani positions at extreme altitudes above 5,000 meters. All surviving IAF Mirage 2000s have undergone the M-2000I/TI upgrade program, extending their service life to the 2040s. The upgrade includes AESA radar, new cockpit displays, and extended BVR missile capability.",
+    "specs": [
+      { "key": "Max Speed",       "value": "Mach 2.2" },
+      { "key": "Combat Range",    "value": "1,550 km" },
+      { "key": "Service Ceiling", "value": "17,060 m" },
+      { "key": "MTOW",            "value": "17,000 kg" },
+      { "key": "IAF Service",     "value": "1985" },
+      { "key": "Engine",          "value": "1× SNECMA M53-P2" },
+      { "key": "Thrust",          "value": "95.1 kN (afterburning)" },
+      { "key": "IAF Name",        "value": "Vajra" }
+    ],
+    "gallery": [
+      "images/mirage_1.jpg","images/mirage_2.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mikoyan MiG-21",
+    "role": "Supersonic Interceptor / Fighter",
+    "category": "retired",
+    "origin": "Russia",
+    "manufacturer": "Mikoyan-Gurevich",
+    "img": "images/mig-21.jpg",
+    "description": "The MiG-21 holds the distinction of being the world's most-produced supersonic jet fighter and served the IAF for over six decades (1963–2025). India operated variants from the original MiG-21F-13 to the final MiG-21 Bison (a heavily upgraded variant with modern avionics). Despite earning the unfortunate nickname 'Flying Coffin' due to accidents, the MiG-21 had a distinguished combat record, including shooting down a Pakistani F-16 during the 2019 Balakot crisis. The Bison upgrade gave it capabilities comparable to far newer aircraft. The final MiG-21 squadron was decommissioned in 2025.",
+    "specs": [
+      { "key": "Max Speed",     "value": "Mach 2.05" },
+      { "key": "Combat Range",  "value": "1,160 km" },
+      { "key": "IAF Service",   "value": "1963–2025" },
+      { "key": "Engine",        "value": "1× R-25-300" },
+      { "key": "Country",       "value": "🇷🇺 Russia" },
+      { "key": "Units Operated","value": "~874" }
+    ],
+    "gallery": [
+      "images/mig-21_1.jpg","images/mig-21_2.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Mikoyan MiG-23",
+    "role": "Variable-Sweep Wing Fighter",
+    "category": "retired",
+    "origin": "Russia",
+    "manufacturer": "Mikoyan",
+    "img": "images/mig-23.jpg",
+    "description": "The MiG-23 introduced variable-geometry swing-wings to the IAF. India operated the MiG-23MF (fighter variant) and MiG-23BN (ground attack variant). The swing-wing mechanism allowed it to adapt between high-speed dash performance with wings swept, and better low-speed handling with wings extended. The MF variant was capable of beyond-visual-range intercepts, while the BN was an effective strike platform. India retired all MiG-23s by 2007 after three decades of service.",
+    "specs": [
+      { "key": "Max Speed",       "value": "Mach 2.35" },
+      { "key": "Service Ceiling", "value": "18,500 m" },
+      { "key": "IAF Service",     "value": "1973–2007" },
+      { "key": "Engine",          "value": "1× Tumansky R-35" },
+      { "key": "Variants",        "value": "MF / BN" },
+      { "key": "Country",         "value": "🇷🇺 Russia" }
+    ],
+    "gallery": [
+      "images/mig-23_1.jpg","images/mig-23_2.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Mikoyan MiG-27 (Bahadur)",
+    "role": "Ground Attack / Strike Aircraft",
+    "category": "retired",
+    "origin": "Russia",
+    "manufacturer": "Mikoyan / HAL",
+    "img": "images/mig-27.jpg",
+    "description": "Named 'Bahadur' (Brave) by the IAF, the MiG-27 was a dedicated ground attack variant of the MiG-23, sharing the swing-wing design but optimized for surface strikes. India's MiG-27Ms were licence-produced by HAL. The aircraft was equipped with a powerful GSh-6-30 six-barrel cannon and could carry a wide variety of bombs and rockets. Its last sortie was flown from Jodhpur Air Base in December 2019 during a farewell formation flight over Rajasthan's Thar desert.",
+    "specs": [
+      { "key": "Max Speed",    "value": "Mach 1.7" },
+      { "key": "Combat Range", "value": "780 km" },
+      { "key": "IAF Service",  "value": "1985–2019" },
+      { "key": "Engine",       "value": "1× R-29B-300" },
+      { "key": "IAF Name",     "value": "Bahadur" },
+      { "key": "Built in India","value": "Yes (HAL)" }
+    ],
+    "gallery": [
+      "images/mig-27_1.jpg","images/mig-27_2.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "HAL HF-24 Marut",
+    "role": "Fighter-Bomber (First Indian Jet)",
+    "category": "retired",
+    "origin": "India",
+    "manufacturer": "HAL (designed by Dr. Kurt Tank)",
+    "img": "images/marut.jpg",
+    "description": "The HAL HF-24 Marut ('Spirit of the Tempest') was the first jet aircraft to be designed and manufactured entirely in India, and holds an iconic place in the history of Indian aviation. The project was led by renowned German aircraft designer Dr. Kurt Tank (famous for the Fw 190). The Marut entered IAF service in 1967 and saw combat in the 1971 Indo-Pakistani War, flying ground attack missions in East Pakistan (now Bangladesh). The Marut was ultimately limited by its underpowered British Orpheus engines, preventing it from achieving supersonic performance in level flight. It remains a proud milestone — India's first homegrown military jet.",
+    "specs": [
+      { "key": "Max Speed",    "value": "Mach 1.02" },
+      { "key": "Combat Range", "value": "760 km" },
+      { "key": "IAF Service",  "value": "1967–1985" },
+      { "key": "Engine",       "value": "2× Orpheus 703" },
+      { "key": "Designer",     "value": "Dr. Kurt Tank" },
+      { "key": "Significance", "value": "First Indian Jet" }
+    ],
+    "gallery": [
+      "images/marut_1.jpg","images/marut_2.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Folland Gnat",
+    "role": "Lightweight Fighter",
+    "category": "retired",
+    "origin": "United Kingdom",
+    "manufacturer": "Folland Aircraft / HAL",
+    "img": "images/folland.jpg",
+    "description": "The Folland Gnat earned the legendary nickname 'Sabre Slayer' during the 1965 Indo-Pakistani War for its remarkable success against Pakistan's larger, heavier F-86 Sabre jets. The Gnat's tiny size (~6 meters wingspan), exceptional agility, and high roll rate made it nearly impossible to track in a turning dogfight. It was instrumental in aerial victories over Sargodha and Halwara sectors. India became a major operator, and the aircraft was later upgraded and locally produced as the HAL Ajeet.",
+    "specs": [
+      { "key": "Max Speed",    "value": "Mach 0.98" },
+      { "key": "Range",        "value": "800 km" },
+      { "key": "IAF Service",  "value": "1958–1978" },
+      { "key": "Engine",       "value": "1× Orpheus 701" },
+      { "key": "Wingspan",     "value": "6.73 m" },
+      { "key": "Combat Record","value": "1965 War" }
+    ],
+    "gallery": [
+      "images/folland_1.jpg", "images/folland_2.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "HAL Ajeet",
+    "role": "Upgraded Lightweight Fighter",
+    "category": "retired",
+    "origin": "India",
+    "manufacturer": "HAL Bangalore",
+    "img": "images/ajeet.jpg",
+    "description": "'Ajeet' meaning 'Unconquered' was HAL's improved and indigenised version of the Folland Gnat. The Ajeet featured upgraded avionics, two additional underwing hardpoints (increased from 2 to 4), enhanced weapons capability including rockets and bombs, and improved reliability over the original Gnat. HAL manufactured 79 Ajeets for the IAF. The aircraft served as a light fighter and trainer before retirement in 1991. The Ajeet represented an important step in India's indigenous aviation manufacturing capability.",
+    "specs": [
+      { "key": "Max Speed",  "value": "Mach 0.98" },
+      { "key": "Range",      "value": "900 km" },
+      { "key": "IAF Service","value": "1977–1991" },
+      { "key": "Engine",     "value": "1× Orpheus 701-05" },
+      { "key": "Hardpoints", "value": "4" },
+      { "key": "Built",      "value": "79 by HAL" }
+    ],
+    "gallery": [
+      "images/ajeet_1.jpg", "images/ajeet_2.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Dassault Ouragan (Toofani)",
+    "role": "Early Jet Fighter-Bomber",
+    "category": "retired",
+    "origin": "France",
+    "manufacturer": "Dassault Aviation",
+    "img": "images/ouragan.jpg",
+    "description": "The Dassault Ouragan, named 'Toofani' (Storm) by the IAF, was India's first operational jet fighter aircraft, marking the dawn of the jet age for Indian military aviation. India received 104 Toofanis beginning in 1953. The aircraft had a straight wing design powered by a Rolls-Royce Nene centrifugal turbojet. The Toofani served during the liberation of Goa in 1961 (Operation Vijay) and the 1965 Indo-Pakistani War. Despite being underpowered by later standards, the Ouragan gave the IAF its first jet combat experience.",
+    "specs": [
+      { "key": "Max Speed", "value": "940 km/h" },
+      { "key": "Range",     "value": "920 km" },
+      { "key": "IAF Service","value": "1953–1973" },
+      { "key": "Engine",    "value": "1× RR Nene 104B" },
+      { "key": "Units",     "value": "104 aircraft" },
+      { "key": "IAF Name",  "value": "Toofani" }
+    ],
+    "gallery": [
+      "images/ouragan_1.jpg", "images/ouragan_2.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Dassault Mystère IV",
+    "role": "Transonic Fighter-Bomber",
+    "category": "retired",
+    "origin": "France",
+    "manufacturer": "Dassault Aviation",
+    "img": "images/mystere_iv.jpg",
+    "description": "The Dassault Mystère IVA was a significant upgrade over the Ouragan, featuring swept wings and near-transonic performance. India operated 110 Mystère IVAs and used them extensively in the 1965 Indo-Pakistani War for close air support, strafing runs, and ground attack missions. The aircraft proved effective against Pakistani Patton tanks during the battles around Chhamb and Asal Uttar. Indian Mystères reportedly shot down Pakistani Sabres during aerial engagements. The type was retired by 1973 as more modern aircraft entered service.",
+    "specs": [
+      { "key": "Max Speed",  "value": "Mach 1.0 (dive)" },
+      { "key": "Range",      "value": "1,200 km" },
+      { "key": "IAF Service","value": "1957–1973" },
+      { "key": "Engine",     "value": "1× Hispano Verdon 350" },
+      { "key": "Units",      "value": "110 aircraft" },
+      { "key": "Role",       "value": "Fighter-Bomber" }
+    ],
+    "gallery": ["images/mystere_iv_1.jpg", "images/mystere_iv_2.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Hawker Hunter",
+    "role": "Fighter / Ground Attack",
+    "category": "retired",
+    "origin": "United Kingdom",
+    "manufacturer": "Hawker Aircraft",
+    "img": "images/hawker_hunter.jpg",
+    "description": "The Hawker Hunter is celebrated for one of the most dramatic episodes in Indian military history — the Battle of Longewala in December 1971. When a Pakistani armored column of over 2,000 men and 65 tanks crossed into Rajasthan expecting little resistance, IAF Hunters arrived at dawn and decimated the column, destroying dozens of tanks and vehicles in sustained ground attack passes. The battle later inspired the Bollywood film 'Border.' India operated the Hunter F.56 and T.66 variants. The last IAF Hunters were retired in 1999.",
+    "specs": [
+      { "key": "Max Speed",  "value": "Mach 0.94" },
+      { "key": "Range",      "value": "2,965 km" },
+      { "key": "IAF Service","value": "1957–1999" },
+      { "key": "Engine",     "value": "1× Rolls-Royce Avon 207" },
+      { "key": "Famous For", "value": "Battle of Longewala" },
+      { "key": "Units",      "value": "161 aircraft" }
+    ],
+    "gallery": ["images/hawker_hunter_1.jpg", "images/hawker_hunter_2.jpg"]
+  },
+  {
+    "id": 16,
+    "name": "English Electric Canberra",
+    "role": "High-Altitude Bomber / Reconnaissance",
+    "category": "retired",
+    "origin": "United Kingdom",
+    "manufacturer": "English Electric / HAL",
+    "img": "images/canberra.jpg",
+    "description": "India was the last country in the world to retire the English Electric Canberra, doing so in May 2007 — 50 years after first operating the type. The Canberra served the IAF in both the bomber and photo-reconnaissance roles. In 1971, IAF Canberras conducted daring night raids deep into Pakistani territory, including Karachi, Lahore, and Rawalpindi. India also used HAL-produced Canberras for high-altitude photoreconnaissance of Himalayan border areas. Its retirement in 2007 marked the end of an era.",
+    "specs": [
+      { "key": "Max Speed",       "value": "917 km/h" },
+      { "key": "Service Ceiling", "value": "14,630 m" },
+      { "key": "IAF Service",     "value": "1957–2007" },
+      { "key": "Engine",          "value": "2× RR Avon 109" },
+      { "key": "Last Operator",   "value": "World's last" },
+      { "key": "Role",            "value": "Bomber / Recce" }
+    ],
+    "gallery": ["images/canberra_1.jpg", "images/canberra_2.jpg"]
+  },
+  {
+    "id": 17,
+    "name": "HAL AMCA",
+    "role": "5th-Generation Stealth Fighter",
+    "category": "future",
+    "origin": "India",
+    "manufacturer": "DRDO / ADA / HAL",
+    "img": "images/amca.jpg",
+    "description": "The Advanced Medium Combat Aircraft (AMCA) is India's most ambitious defence aviation project — a fully indigenous 5th-generation twin-engine stealth multirole fighter. Developed by the Aeronautical Development Agency (ADA) with HAL as the production partner, the AMCA features all-aspect stealth shaping, internal weapons bays, an AESA radar, distributed aperture system, IRST sensors, and a glass cockpit. It is designed for supercruise (supersonic flight without afterburner). The AMCA received government approval in 2023 and prototype construction is underway. The IAF requires 120+ AMCAs with IOC targeted around 2035.",
+    "specs": [
+      { "key": "Target Speed",     "value": "Mach 1.8+ (supercruise)" },
+      { "key": "Generation",       "value": "5th Gen Stealth" },
+      { "key": "Expected IOC",     "value": "~2035" },
+      { "key": "Engine (Planned)", "value": "2× GE F414 (initial)" },
+      { "key": "Weapons",          "value": "Internal Bays + Pylons" },
+      { "key": "AESA Radar",       "value": "Yes" },
+      { "key": "Country",          "value": "🇮🇳 India" },
+      { "key": "IAF Requirement",  "value": "120+ aircraft" }
+    ],
+    "gallery": [
+      "images/amca_1.jpg", "images/amca_2.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Tejas Mk2 (MWF)",
+    "role": "Medium Weight Fighter",
+    "category": "future",
+    "origin": "India",
+    "manufacturer": "HAL / ADA",
+    "img": "images/tejas_mk2.jpg",
+    "description": "The Tejas Mk2, also called the Medium Weight Fighter (MWF), is an evolved and significantly enlarged derivative of the Tejas Mk1. It features a longer fuselage, more powerful GE F414-INS6 engine (98 kN), four additional weapon pylons (total 11), extended range, and upgraded AESA radar. The aircraft will be capable of internal carriage of the Astra missile and has provisions for conformal fuel tanks. The IAF has a requirement for 97 to 108 Mk2 aircraft, to be produced at HAL's expanded production line in Bengaluru. First flight is expected around 2025–26 with IOC by 2028.",
+    "specs": [
+      { "key": "Target Speed",    "value": "Mach 1.8+" },
+      { "key": "Engine",          "value": "1× GE F414-INS6" },
+      { "key": "Thrust",          "value": "98 kN (afterburning)" },
+      { "key": "Expected IOC",    "value": "~2028" },
+      { "key": "Pylons",          "value": "11 hardpoints" },
+      { "key": "IAF Requirement", "value": "97–108 aircraft" },
+      { "key": "Generation",      "value": "4.5 Gen" },
+      { "key": "Country",         "value": "🇮🇳 India" }
+    ],
+    "gallery": ["images/tejas_mk2_1.jpg", "images/tejas_mk2_2.jpg"]
+  },
+  {
+    "id": 19,
+    "name": "Twin Engine Deck Based Fighter (TEDBF)",
+    "role": "Carrier-Based Naval Fighter",
+    "category": "future",
+    "origin": "India",
+    "manufacturer": "HAL / DRDO / ADA",
+    "img": "images/tedbf.jpg",
+    "description": "The Twin Engine Deck Based Fighter (TEDBF) is a purpose-designed carrier-borne fighter being developed by HAL for the Indian Navy, intended to eventually replace the MiG-29K/KUB fleet. The TEDBF will operate from INS Vikrant and INS Vikramaditya using STOBAR (Short Take-Off But Arrested Recovery) technology. Key design features include folding wings for carrier hangar stowage, a reinforced undercarriage, an arrestor hook, and twin engines for enhanced safety over water operations. IOC is targeted around 2031–32.",
+    "specs": [
+      { "key": "Target Speed",     "value": "Mach 1.8+" },
+      { "key": "Engine (Planned)", "value": "2× GE F414" },
+      { "key": "Expected IOC",     "value": "~2031" },
+      { "key": "Carrier Ops",      "value": "INS Vikrant / Vikramaditya" },
+      { "key": "Takeoff",          "value": "STOBAR" },
+      { "key": "Navy Requirement", "value": "57 aircraft" },
+      { "key": "Role",             "value": "Multirole Naval" },
+      { "key": "Country",          "value": "🇮🇳 India" }
+    ],
+    "gallery": ["images/tedbf_1.jpg", "images/tedbf_2.jpg"]
+  },
+  {
+    "id": 20,
+    "name": "HAL Naval AMCA",
+    "role": "Carrier-Based Stealth Fighter (Concept)",
+    "category": "future",
+    "origin": "India",
+    "manufacturer": "DRDO / HAL (Concept)",
+    "img": "images/naval_amca.jpg",
+    "description": "The HAL Naval AMCA is a conceptual carrier-based variant of the Advanced Medium Combat Aircraft, envisioned for deployment on India's planned supercarrier INS Vishal (currently in study phase). The naval AMCA would incorporate all the stealth and 5th-generation features of the land-based AMCA, with additional naval modifications including carrier-compatible undercarriage, folding wing surfaces, an arrestor hook, and corrosion-resistant coatings for maritime operations. This remains a long-term, aspirational concept beyond 2040. If realized, it would make India one of a select few nations to operate a carrier-based stealth fighter.",
+    "specs": [
+      { "key": "Generation", "value": "5th Gen Stealth" },
+      { "key": "Platform",   "value": "Future INS Vishal" },
+      { "key": "Status",     "value": "Concept Phase" },
+      { "key": "Expected",   "value": "2040+" },
+      { "key": "Role",       "value": "Carrier Stealth Fighter" },
+      { "key": "Country",    "value": "🇮🇳 India" },
+      { "key": "Based On",   "value": "AMCA Platform" },
+      { "key": "Navy Use",   "value": "Carrier-borne ops" }
+    ],
+    "gallery": ["images/naval_amca_1.jpg", "images/naval_amca_2.jpg"]
+  }
+]

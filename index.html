@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050a14" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Wings of Bharat — 3D IAF Encyclopedia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- ══ THREE.JS BACKGROUND ══ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ══ CUSTOM CURSOR ══ -->
+  <div id="c-dot"></div>
+  <div id="c-ring"></div>
+
+  <!-- ══ HEADER ══ -->
+  <header id="site-header">
+    <div class="logo">
+      <div class="logo-hex">✈</div>
+      <div class="logo-text-block">
+        <div class="logo-name">WINGS OF BHARAT</div>
+        <div class="logo-sub">IAF · Combat Aircraft Registry</div>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <span class="hnav-link" onclick="SoundEngine.navTick(); smoothScroll('section-active')">Active</span>
+      <span class="hnav-link" onclick="SoundEngine.navTick(); smoothScroll('section-retired')">Legacy</span>
+      <span class="hnav-link" onclick="SoundEngine.navTick(); smoothScroll('section-future')">Horizon</span>
+    </nav>
+    <div class="hstat">
+      <span class="hs-accent">20</span> AIRCRAFT · <span class="hs-accent">3</span> ERAS
+    </div>
+    <button class="mute-btn" id="mute-btn" title="Toggle sound" onclick="toggleSound()">
+      <svg id="mute-icon-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+      </svg>
+      <svg id="mute-icon-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+        <line x1="23" y1="9" x2="17" y2="15"/>
+        <line x1="17" y1="9" x2="23" y2="15"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="hero-section">
+    <div class="hero-content">
+      <div class="hero-eyebrow">OPEN ARCHIVE · DECLASSIFIED</div>
+      <h1 class="hero-h1">
+        <span class="ht-white">WINGS</span><br>
+        <span class="ht-orange">OF BHARAT</span>
+      </h1>
+      <p class="hero-desc">A living 3D encyclopedia of Indian Air Force combat aircraft — from Cold War veterans to 5th‑generation stealth.</p>
+      <div class="hero-stats-row">
+        <div class="hsr-item">
+          <div class="hsr-num c-orange">06</div>
+          <div class="hsr-label">In Service</div>
+        </div>
+        <div class="hsr-sep"></div>
+        <div class="hsr-item">
+          <div class="hsr-num c-gray">10</div>
+          <div class="hsr-label">Retired</div>
+        </div>
+        <div class="hsr-sep"></div>
+        <div class="hsr-item">
+          <div class="hsr-num c-cyan">04</div>
+          <div class="hsr-label">Future</div>
+        </div>
+      </div>
+      <button class="hero-cta" onclick="SoundEngine.unlock(); SoundEngine.ctaLaunch(); document.getElementById('fleet-anchor').scrollIntoView({behavior:'smooth'})">
+        <span>EXPLORE FLEET</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- HUD corners -->
+    <div class="hud hud-tl"></div>
+    <div class="hud hud-tr"></div>
+    <div class="hud hud-bl"></div>
+    <div class="hud hud-br"></div>
+
+    <!-- Scan line animation -->
+    <div class="hero-scan"></div>
+
+    <!-- Radar rings decoration -->
+    <div class="radar-wrap">
+      <div class="radar-ring rr1"></div>
+      <div class="radar-ring rr2"></div>
+      <div class="radar-ring rr3"></div>
+      <div class="radar-sweep"></div>
+      <div class="radar-dot"></div>
+    </div>
+  </section>
+
+  <!-- ══ FLEET SECTION ══ -->
+  <div id="fleet-anchor"></div>
+  <section id="fleet-section">
+
+    <!-- Filter bar -->
+    <div class="fbar">
+      <div class="fbar-label">FILTER FLEET</div>
+      <div class="fbar-btns">
+        <button class="fbtn f-active-all" onclick="filterCards('all', this)">
+          <span class="fbdot"></span>All Aircraft
+        </button>
+        <button class="fbtn" onclick="filterCards('active', this)">
+          <span class="fbdot"></span>Active
+        </button>
+        <button class="fbtn" onclick="filterCards('retired', this)">
+          <span class="fbdot"></span>Retired
+        </button>
+        <button class="fbtn" onclick="filterCards('future', this)">
+          <span class="fbdot"></span>Future
+        </button>
+      </div>
+    </div>
+
+    <!-- Active -->
+    <div class="sec-label sl-active" data-section="active" id="section-active">
+      <div class="sl-line"></div>
+      <div class="sl-badge"><span class="sl-dot"></span>Currently In Service</div>
+      <div class="sl-line"></div>
+    </div>
+    <div class="cards-grid" id="grid-active"></div>
+
+    <!-- Retired -->
+    <div class="sec-label sl-retired" data-section="retired" id="section-retired">
+      <div class="sl-line"></div>
+      <div class="sl-badge"><span class="sl-dot"></span>Retired / Phased Out</div>
+      <div class="sl-line"></div>
+    </div>
+    <div class="cards-grid" id="grid-retired"></div>
+
+    <!-- Future -->
+    <div class="sec-label sl-future" data-section="future" id="section-future">
+      <div class="sl-line"></div>
+      <div class="sl-badge"><span class="sl-dot"></span>Under Development</div>
+      <div class="sl-line"></div>
+    </div>
+    <div class="cards-grid" id="grid-future"></div>
+
+  </section>
+
+  <footer>
+    <div class="ft-logo">WINGS OF BHARAT</div>
+    <div class="ft-note">Informational encyclopedia of Indian Air Force &amp; Navy combat aircraft · Educational purposes only</div>
+  </footer>
+
+  <!-- ══ MODAL ══ -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModalOverlay(event)">
+    <div class="modal-box" id="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+
+      <!-- Hero image area -->
+      <div class="modal-img-area">
+        <img id="m-img" src="" alt="" onerror="this.style.display='none'" />
+        <div class="m-img-fade"></div>
+        <div class="m-hud-tl"></div>
+        <div class="m-hud-br"></div>
+        <div class="m-img-content">
+          <div id="m-status" class="m-status"></div>
+          <div id="m-name"   class="m-name"></div>
+          <div id="m-role"   class="m-role"></div>
+        </div>
+      </div>
+
+      <!-- Text body -->
+      <div class="modal-body">
+        <div class="mb-label">AIRCRAFT OVERVIEW</div>
+        <p id="m-desc" class="m-desc"></p>
+        <div class="mb-label">TECHNICAL DATA</div>
+        <div id="m-specs" class="m-specs-grid"></div>
+        <div class="mb-label">GALLERY</div>
+        <div id="m-gallery" class="m-gallery"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
