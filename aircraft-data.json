@@ -6,7 +6,7 @@
     "category": "active",
     "origin": "India",
     "manufacturer": "HAL Bangalore",
-    "img": "images/HAL_tEJAS.jpg",
+    "img": "images/HAL_Tejas.jpg",
     "description": "HAL Tejas is India's indigenous 4th-generation light combat aircraft developed by Hindustan Aeronautics Limited under the Light Combat Aircraft programme. It is the smallest and lightest supersonic combat aircraft in its class, featuring a tailless compound delta wing configuration with fly-by-wire flight controls. Tejas achieved Initial Operational Clearance (IOC) in 2016 and Full Operational Clearance (FOC) in 2019. The IAF has ordered over 180 aircraft across Mk1 and Mk1A variants. The Mk1A features an Active Electronically Scanned Array (AESA) radar, advanced electronic warfare suite, and beyond-visual-range (BVR) missiles. A symbol of India's Atmanirbhar Bharat initiative in defence.",
     "specs": [
       { "key": "Max Speed",        "value": "Mach 1.8" },
@@ -249,7 +249,7 @@
     "category": "retired",
     "origin": "India",
     "manufacturer": "HAL Bangalore",
-    "img": "images/ajeet.jpg",
+    "img": "images/Ajeet.jpg",
     "description": "'Ajeet' meaning 'Unconquered' was HAL's improved and indigenised version of the Folland Gnat. The Ajeet featured upgraded avionics, two additional underwing hardpoints (increased from 2 to 4), enhanced weapons capability including rockets and bombs, and improved reliability over the original Gnat. HAL manufactured 79 Ajeets for the IAF. The aircraft served as a light fighter and trainer before retirement in 1991. The Ajeet represented an important step in India's indigenous aviation manufacturing capability.",
     "specs": [
       { "key": "Max Speed",  "value": "Mach 0.98" },
@@ -291,7 +291,7 @@
     "category": "retired",
     "origin": "France",
     "manufacturer": "Dassault Aviation",
-    "img": "images/mystere_iv.jpg",
+    "img": "images/Mystere_iv.jpg",
     "description": "The Dassault Mystère IVA was a significant upgrade over the Ouragan, featuring swept wings and near-transonic performance. India operated 110 Mystère IVAs and used them extensively in the 1965 Indo-Pakistani War for close air support, strafing runs, and ground attack missions. The aircraft proved effective against Pakistani Patton tanks during the battles around Chhamb and Asal Uttar. Indian Mystères reportedly shot down Pakistani Sabres during aerial engagements. The type was retired by 1973 as more modern aircraft entered service.",
     "specs": [
       { "key": "Max Speed",  "value": "Mach 1.0 (dive)" },
@@ -301,7 +301,7 @@
       { "key": "Units",      "value": "110 aircraft" },
       { "key": "Role",       "value": "Fighter-Bomber" }
     ],
-    "gallery": ["images/mystere_iv_1.jpg", "images/mystere_iv_2.jpg"
+    "gallery": ["images/Mystere_iv_1.jpg", "images/Mystere_iv_2.jpg"
     ]
   },
   {
